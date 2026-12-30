@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Produttori Arborea · Storyboard video riepilogativo 2026</title>
+<style>
+@font-face{font-family:"Fredoka";src:url("assets/fonts/fredoka-latin.woff2") format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Roboto Flex";src:url("assets/fonts/robotoflex-latin.woff2") format("woff2");font-weight:100 1000;font-display:swap}
+:root{--pa-campagna:#004928;--pa-foglia:#95C11F;--pa-oro:#D7B46A;--pa-sabbia:#FFF7F1;--pa-bianco:#FFFFFF;--pa-ferro:#535A60;--pa-argento:#B6C0C6;--pa-notte:#000E1E;
+  --title:"Fredoka",system-ui,sans-serif;--text:"Roboto Flex",-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --pa-radius-m:16px;--pa-radius-l:24px;--pa-radius-pill:999px;--max:1440px;--pad:40px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--pa-sabbia);color:var(--pa-notte);font-family:var(--text);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+@media (max-width:720px){:root{--pad:16px}}
+.masthead{background:var(--pa-campagna);color:var(--pa-sabbia);padding:64px 0 56px}
+.masthead .wrap{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:48px;align-items:start}
+@media (max-width:900px){.masthead .wrap{grid-template-columns:1fr}}
+.masthead .txt{display:flex;flex-direction:column;gap:24px}
+.logo{width:200px;height:auto}
+.lockup{display:inline-grid;justify-items:center;gap:12px;width:fit-content}
+.lockup .b{width:220px;height:auto;display:block}.lockup .e{width:44px;height:auto;display:block}
+.eyebrow{width:fit-content;font-size:13px;font-weight:500;text-transform:uppercase;letter-spacing:.08em;padding:4px 12px;border-radius:var(--pa-radius-pill);background:rgba(255,255,255,.14)}
+h1{font-family:var(--title);font-weight:500;font-size:clamp(34px,4.4vw,60px);line-height:1.1;max-width:18ch}
+.sub{font-size:17px;max-width:62ch;opacity:.88}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.meta div{background:rgba(255,247,241,.08);border-radius:var(--pa-radius-m);padding:16px 18px}
+.meta dt{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--pa-oro);margin-bottom:6px}
+.meta dd{font-size:15px;line-height:1.35}
+.final video{width:100%;aspect-ratio:9/16;border-radius:var(--pa-radius-l);background:var(--pa-notte);display:block}
+.final p{font-size:13px;opacity:.8;margin-top:10px}
+section{padding:48px 0 0}
+.sec-h{font-family:var(--title);font-weight:500;font-size:28px;color:var(--pa-campagna);margin-bottom:24px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:var(--pa-bianco);border-radius:var(--pa-radius-m);padding:24px}
+.card h3{font-family:var(--title);font-weight:500;font-size:19px;color:var(--pa-campagna);margin-bottom:6px}
+.card p{font-size:15px}
+
+/* barra commenti */
+.toolbar{position:sticky;top:0;z-index:5;background:var(--pa-campagna);color:var(--pa-sabbia);margin-top:48px;padding:12px 0}
+.toolbar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.toolbar .label{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--pa-oro)}
+.toolbar .who{display:flex;align-items:center;gap:10px;font-size:14px}
+.toolbar input{font:inherit;font-size:15px;padding:8px 14px;border-radius:var(--pa-radius-pill);border:0;background:var(--pa-sabbia);color:var(--pa-notte);min-width:220px}
+.toolbar button{font-family:var(--text);font-size:14px;font-weight:600;padding:9px 18px;border-radius:var(--pa-radius-pill);border:2px solid var(--pa-sabbia);background:transparent;color:var(--pa-sabbia);cursor:pointer}
+.toolbar button.pdf-all{background:var(--pa-foglia);border-color:var(--pa-foglia);color:var(--pa-notte)}
+.toolbar button:hover{filter:brightness(1.08)}
+.toolbar button:focus-visible,.toolbar input:focus-visible{outline:3px solid var(--pa-oro);outline-offset:2px}
+.copied{font-size:14px;color:var(--pa-oro)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(440px,1fr));gap:56px 32px}
+@media (max-width:520px){.grid{grid-template-columns:1fr}}
+.beat{display:grid;grid-template-columns:180px minmax(0,1fr);gap:20px;align-items:start}
+.frame{position:relative;aspect-ratio:9/16;border:0;padding:0;border-radius:var(--pa-radius-m);overflow:hidden;background:var(--pa-notte);cursor:pointer;display:block;width:100%}
+.frame video,.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.frame:focus-visible{outline:3px solid var(--pa-oro);outline-offset:3px}
+.tc{position:absolute;left:8px;top:8px;font-size:11px;font-weight:600;letter-spacing:.06em;color:var(--pa-sabbia);background:rgba(0,14,30,.6);padding:3px 8px;border-radius:var(--pa-radius-pill)}
+.play{position:absolute;inset:0;display:grid;place-items:center;font-size:34px;color:var(--pa-sabbia);text-shadow:0 2px 12px rgba(0,14,30,.6);transition:opacity .2s}
+.frame.on .play{opacity:0}
+.idx{font-family:var(--title);font-weight:500;font-size:20px;color:var(--pa-campagna);margin-bottom:12px}
+.info dl{display:flex;flex-direction:column;gap:10px}
+.info dt{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--pa-ferro)}
+.info dd{font-size:14.5px;line-height:1.45}
+.info dd.vo{font-family:var(--title);font-size:17px;line-height:1.35;color:var(--pa-campagna)}
+.cmt{grid-column:1 / -1;display:flex;flex-direction:column;gap:6px}
+.cmt label{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--pa-ferro)}
+.cmt textarea{font:inherit;font-size:15px;min-height:84px;padding:12px 14px;border-radius:var(--pa-radius-m);border:1.5px solid var(--pa-argento);background:var(--pa-bianco);color:var(--pa-notte);resize:vertical}
+.cmt textarea:focus-visible{outline:3px solid var(--pa-foglia);outline-offset:1px;border-color:var(--pa-campagna)}
+.cmt .saved{font-size:12px;color:var(--pa-ferro);min-height:1em}
+.copy-out{position:fixed;inset:10% 10%;z-index:20;background:var(--pa-bianco);border-radius:var(--pa-radius-l);padding:24px;display:flex;flex-direction:column;gap:12px;box-shadow:0 20px 60px rgba(0,14,30,.3)}
+.copy-out textarea{flex:1;font:inherit;padding:12px}
+.copy-out button{align-self:flex-end;font:inherit;font-weight:600;padding:8px 18px;border-radius:var(--pa-radius-pill);border:0;background:var(--pa-campagna);color:var(--pa-sabbia);cursor:pointer}
+.pdf-head,.pdf-note,.pdf-poster{display:none}
+footer{margin-top:80px;padding:32px 0;border-top:1px solid rgba(0,73,40,.18);font-size:13px;color:var(--pa-ferro)}
+
+/* PDF dei commenti: una pagina per ogni scena commentata */
+@page{size:A4 landscape;margin:14mm}
+@media print{
+  body.print-one > *:not(main){display:none !important}
+  body.print-one main section:not(.scene-sec){display:none !important}
+  body.print-one .scene-sec .sec-h{display:none}
+  body.print-one .beat:not(.printing){display:none !important}
+  body.print-one .grid{display:block}
+  body.print-one .beat.printing{break-before:page;grid-template-columns:62mm minmax(0,1fr);gap:8mm;margin:0}
+  body.print-one .beat.printing.pdf-first{break-before:auto}
+  body.print-one .beat video,body.print-one .play,body.print-one .cmt{display:none !important}
+  body.print-one .pdf-poster{display:block}
+  body.print-one .pdf-head{display:flex;justify-content:space-between;grid-column:1 / -1;font-size:10pt;color:var(--pa-ferro);border-bottom:1px solid var(--pa-argento);padding-bottom:3mm}
+  body.print-one .pdf-note{display:block;grid-column:1 / -1;border-left:4px solid var(--pa-foglia);padding:3mm 5mm;background:#F6F9EC}
+  body.print-one .pdf-note p:first-child{font-size:9pt;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--pa-ferro)}
+  body.print-one .pdf-note p:last-child{font-size:12pt;white-space:pre-wrap}
+  body.print-one .frame{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .toolbar{display:none}
+}
+</style></head>
+<body>
+<header class="masthead"><div class="wrap">
+  <div class="txt">
+    <img class="logo" src="assets/loghi/produttori-arborea-bianco.png" alt="Produttori Arborea">
+    <p class="eyebrow">Storyboard · Reel 9:16 · Bozza 1</p>
+    <h1>Un anno di marketing e comunicazione: il 2026</h1>
+    <p class="sub">Il video riepilogativo delle attività 2026 di Produttori Arborea, per LinkedIn e i social. La voce legge il testo della cooperativa parola per parola, in dieci blocchi: il valore della cooperativa e dei soci, il lavoro del 2026, le campagne di Primoverde, Meridoro e Rossopregio, la chiusura sui quattro marchi. Le immagini vengono dal materiale consegnato: le interviste ai soci e ai colleghi, gli spot, la puntata di Rai 1, le affissioni, gli autobus, la stampa.</p>
+    <dl class="meta">
+      <div><dt>Durata</dt><dd>2:27</dd></div>
+      <div><dt>Formato</dt><dd>Verticale 9:16 · 1080×1920</dd></div>
+      <div><dt>Blocchi</dt><dd>10 + chiusura</dd></div>
+      <div><dt>Canali</dt><dd>LinkedIn, Reels, storie</dd></div>
+      <div><dt>Voce</dt><dd>Simone Grimaldi, maschile calda e dinamica</dd></div>
+      <div><dt>Sottotitoli</dt><dd>Impressi, Roboto Flex</dd></div>
+    </dl>
+  </div>
+  <div class="final">
+    <video src="assets/final/PA_Riepilogo_2026_9x16_v1.mp4" poster="assets/final/poster.jpg" controls playsinline preload="none" aria-label="Video montato, verticale"></video>
+    <p>Il video montato, con voce e musica.</p>
+  </div>
+</div></header>
+
+<main>
+<section><div class="wrap">
+  <div class="cols">
+    <div class="card"><h3>Il racconto</h3><p>Il testo è quello della cooperativa, letto per intero e diviso nei suoi dieci blocchi. Ogni cambio d’inquadratura cade su una parola della voce: quando la voce nomina i soci si vedono i soci, quando nomina un marchio si vede la sua campagna.</p></div>
+    <div class="card"><h3>Le immagini</h3><p>Le persone vengono dalle quattro interviste (soci e colleghi, inquadrati senza i sottopancia), la storia dal video dei 70 anni, le campagne dagli spot Primoverde e Meridoro e dai manifesti, la parte centrale dalla puntata Rai 1 «Azzurro – Storie di mare», dalle affissioni, dagli autobus CTM, dalla stampa e dalla sponsorizzazione del basket. Ogni ripresa compare una sola volta, e non ci sono riprese con il vecchio logo a coccarda.</p></div>
+    <div class="card"><h3>Grafica</h3><p>Sottotitoli nella fascia bassa, sopra l’interfaccia di Reels e LinkedIn. Nei tre blocchi dei marchi il logo del marchio, bianco, sta in alto a sinistra. La puntata Rai 1 è in cornice, su fondo sfocato, con l’etichetta del programma. Chiusura su fondo sabbia con Produttori Arborea e i tre marchi a colori.</p></div>
+  </div>
+</div></section>
+
+<div class="toolbar">
+  <div class="wrap">
+    <span class="label">Commenti</span>
+    <label class="who">Il tuo nome <input type="text" id="whoName" autocomplete="name" placeholder="per firmare i commenti"></label>
+    <button type="button" class="pdf-all" id="pdfAll">Scarica PDF dei commenti</button>
+    <button type="button" id="copyAll">Copia il testo</button>
+    <span class="copied" id="copied" aria-live="polite"></span>
+  </div>
+</div>
+
+<section class="scene-sec"><div class="wrap">
+  <h2 class="sec-h">Le scene</h2>
+  <div class="grid" id="grid">
+    <article class="beat">
+      <button class="frame" aria-label="Riproduci: Il valore di una Cooperativa">
+        <video src="assets/clips/sc1.mp4" poster="assets/clips/sc1.jpg" playsinline preload="none"></video>
+        <span class="tc">0:00,0 – 0:15,0</span><span class="play">▶</span>
+      </button>
+      <div class="info">
+        <p class="idx">Scena 01<span> · Il valore di una Cooperativa</span></p>
+        <dl>
+          <div><dt>Voce</dt><dd class="vo">Il valore di una Cooperativa non si misura soltanto in ciò che produce. Vive nelle persone che ne fanno parte, nelle competenze che mette in campo, nelle filiere che costruisce e nel legame con il territorio.</dd></div>
+          <div><dt>A schermo</dt><dd>Solo sottotitoli.</dd></div>
+          <div><dt>Riprese</dt><dd>70 anni 1:35 · 70 anni 2:21 · Intervista 2 1:06 · Intervista 2 3:00 · 70 anni 1:38 · 70 anni 1:51</dd></div>
+          <div><dt>Regia</dt><dd>Si apre dall’alto sui campi di Arborea e sulla raccolta del mais. Su «vive nelle persone» il primo socio, Renzo Capraro; sulle competenze Daniele Arfeli al quadro dell’impianto; sulle filiere la linea delle angurie; sul legame con il territorio il pascolo.</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="beat">
+      <button class="frame" aria-label="Riproduci: Storia, lavoro, soci">
+        <video src="assets/clips/sc2.mp4" poster="assets/clips/sc2.jpg" playsinline preload="none"></video>
+        <span class="tc">0:15,0 – 0:30,3</span><span class="play">▶</span>
+      </button>
+      <div class="info">
+        <p class="idx">Scena 02<span> · Storia, lavoro, soci</span></p>
+        <dl>
+          <div><dt>Voce</dt><dd class="vo">È un patrimonio fatto di storia, lavoro, qualità e innovazione. Al centro ci sono i soci produttori, le loro aziende e il contributo quotidiano alla crescita della Cooperativa e del sistema agricolo e zootecnico.</dd></div>
+          <div><dt>A schermo</dt><dd>Solo sottotitoli.</dd></div>
+          <div><dt>Riprese</dt><dd>70 anni 0:00 · 70 anni 0:08 · Intervista 4 2:59 · Intervista 4 0:36 · Intervista 2 4:26 · Intervista 3 1:14 · Intervista 4 3:48</dd></div>
+          <div><dt>Regia</dt><dd>Due riprese d’archivio per la storia (le donne nel grano, il lavoro nei campi), il robot di alimentazione su «innovazione». Poi i soci uno per inquadratura: Gianni Sardo, Vittorio Signor con il figlio, Renato Beltrame in stalla. Chiude la raccolta delle patate dal drone su «sistema agricolo e zootecnico».</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="beat">
+      <button class="frame" aria-label="Riproduci: Una realtà che si rinnova">
+        <video src="assets/clips/sc3.mp4" poster="assets/clips/sc3.jpg" playsinline preload="none"></video>
+        <span class="tc">0:30,3 – 0:46,6</span><span class="play">▶</span>
+      </button>
+      <div class="info">
+        <p class="idx">Scena 03<span> · Una realtà che si rinnova</span></p>
+        <dl>
+          <div><dt>Voce</dt><dd class="vo">Raccontare Produttori Arborea significa dare visibilità a questo valore, a una realtà radicata in Sardegna, che cresce e si evolve, capace di innovare e rinnovare il proprio modo di presentarsi, senza perdere il legame con le proprie origini.</dd></div>
+          <div><dt>A schermo</dt><dd>Solo sottotitoli. Sull’animazione del marchio, che ha il fondo chiaro, i sottotitoli diventano verde campagna.</dd></div>
+          <div><dt>Riprese</dt><dd>Pietra Produttori Arborea · 70 anni 2:31 · 70 anni 2:37 · Intervista 2 4:58 · Animazione marchio 0:00 · 70 anni 0:35</dd></div>
+          <div><dt>Regia</dt><dd>La pietra con il nome della cooperativa, la sede e i campi dal drone. Su «cresce e si evolve» Federica Delussu al punto vendita; su «capace di innovare e rinnovare il proprio modo di presentarsi» l’animazione in cui la coccarda diventa il marchio nuovo. Chiude l’archivio della sede storica su «senza perdere il legame con le proprie origini».</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="beat">
+      <button class="frame" aria-label="Riproduci: Il 2026: una comunicazione sola">
+        <video src="assets/clips/sc4.mp4" poster="assets/clips/sc4.jpg" playsinline preload="none"></video>
+        <span class="tc">0:46,6 – 1:11,1</span><span class="play">▶</span>
+      </button>
+      <div class="info">
+        <p class="idx">Scena 04<span> · Il 2026: una comunicazione sola</span></p>
+        <dl>
+          <div><dt>Voce</dt><dd class="vo">Nel 2026 abbiamo lavorato per rendere questa identità sempre più riconoscibile, sviluppando un racconto capace di valorizzare la Produttori Arborea nel suo insieme e, allo stesso tempo, di dare voce alle specificità delle sue filiere. Una comunicazione costruita attraverso linguaggi, contenuti e strumenti diversi, ma guidata da una visione comune.</dd></div>
+          <div><dt>A schermo</dt><dd>Solo sottotitoli. Sulla ripresa Rai 1 l’etichetta «Rai 1 · Azzurro – Storie di mare».</dd></div>
+          <div><dt>Riprese</dt><dd>Affissione Oristano Via Petri 07.04.26 · Affissione Oristano Via Solferino 07.04.26 · Affissione Oristano Viale Repubblica 07.04.26 · Animazione marchio 0:31 · 70 anni 1:32 · Generico (verticale) 0:44 · Rai 1 · Azzurro 2:12 · Foto WhatsApp 2026-12-10 at 08.28.27 (pagina intera) · Foto WhatsApp 2026-12-16 at 15.42.07 (pagina intera) · CTM Meridoro · Foto WhatsApp 2026-12-29 at 12.45.32 · 70 anni 2:35</dd></div>
+          <div><dt>Regia</dt><dd>Il blocco più lungo è un riepilogo dell’anno: le affissioni a Oristano, il marchio con i volti, le carote e la stalla per le filiere. Su «una comunicazione» la puntata Rai 1, in cornice perché la registrazione è a bassa risoluzione. Poi i mezzi uno per parola: la stampa («Arborea fuori da Arborea»), il Meat talk show, l’autobus CTM, la sponsorizzazione del basket. Chiude l’assemblea dei soci su «una visione comune».</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="beat">
+      <button class="frame" aria-label="Riproduci: Tre brand">
+        <video src="assets/clips/sc5.mp4" poster="assets/clips/sc5.jpg" playsinline preload="none"></video>
+        <span class="tc">1:11,1 – 1:19,6</span><span class="play">▶</span>
+      </button>
+      <div class="info">
+        <p class="idx">Scena 05<span> · Tre brand</span></p>
+        <dl>
+          <div><dt>Voce</dt><dd class="vo">Questa visione si esprime attraverso i brand Primoverde, Meridoro e Rossopregio, ciascuno con una propria identità.</dd></div>
+          <div><dt>A schermo</dt><dd>Solo sottotitoli.</dd></div>
+          <div><dt>Riprese</dt><dd>70 anni 1:43 · PRODUTTORIARBOREA_CAMPAGNAprimoverde_SOCIALcarota (1) (pagina intera) · Affissione SS Via C.Felice (pagina intera) · CTM Rossopregio · Intervista 3 2:30</dd></div>
+          <div><dt>Regia</dt><dd>Il punto vendita, poi un materiale per marchio, sincronizzato col nome: il manifesto della carota Primoverde, l’affissione Meridoro «La buona crescita», l’autobus Rossopregio. Su «ciascuno con una propria identità» Sandra Panetto davanti alla sede.</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="beat">
+      <button class="frame" aria-label="Riproduci: Primoverde · Cogli l’ottimo">
+        <video src="assets/clips/sc6.mp4" poster="assets/clips/sc6.jpg" playsinline preload="none"></video>
+        <span class="tc">1:19,6 – 1:32,4</span><span class="play">▶</span>
+      </button>
+      <div class="info">
+        <p class="idx">Scena 06<span> · Primoverde · Cogli l’ottimo</span></p>
+        <dl>
+          <div><dt>Voce</dt><dd class="vo">Con la campagna «Cogli l’ottimo», Primoverde porta al centro la qualità dell’ortofrutta, la freschezza e la stagionalità delle produzioni, raccontando il legame con la terra e il lavoro dei produttori.</dd></div>
+          <div><dt>A schermo</dt><dd>Marchio Primoverde bianco in alto a sinistra dalla seconda inquadratura. Sottotitoli.</dd></div>
+          <div><dt>Riprese</dt><dd>PRODUTTORIARBOREA_CAMPAGNAprimoverde_SOCIALpatata (pagina intera) · Spot Primoverde 0:13 · Spot Primoverde 0:16 · Spot Primoverde 0:20 · Rai 1 · Azzurro 6:07 · Spot Primoverde 0:18 · _MG_4571 · Spot Primoverde 0:22 · Tecnici Primoverde_fragole</dd></div>
+          <div><dt>Regia</dt><dd>Si apre sul manifesto della patata, poi lo spot «Cogli l’ottimo»: l’agricoltore nel campo, le patate nella terra, il trattore col raccolto. Sulla stagionalità i meloni della puntata Rai 1; sul legame con la terra i tecnici con le patate; sul lavoro dei produttori i tecnici tra le fragole.</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="beat">
+      <button class="frame" aria-label="Riproduci: Meridoro · La buona crescita">
+        <video src="assets/clips/sc7.mp4" poster="assets/clips/sc7.jpg" playsinline preload="none"></video>
+        <span class="tc">1:32,4 – 1:47,4</span><span class="play">▶</span>
+      </button>
+      <div class="info">
+        <p class="idx">Scena 07<span> · Meridoro · La buona crescita</span></p>
+        <dl>
+          <div><dt>Voce</dt><dd class="vo">Con «La Buona Crescita», Meridoro valorizza il sapere e la competenza che sostengono il mondo agricolo e zootecnico: la nutrizione, l’assistenza e il supporto tecnico che accompagnano il lavoro di agricoltori e allevatori.</dd></div>
+          <div><dt>A schermo</dt><dd>Marchio Meridoro bianco in alto a sinistra dalla seconda inquadratura. Sottotitoli.</dd></div>
+          <div><dt>Riprese</dt><dd>PRODUTTORIARBOREA_CAMPAGNAmeridoro_SOCIAL (pagina intera) · Spot Meridoro 0:07 · Rai 1 · Azzurro 3:12 · Spot Meridoro 0:00 · Spot Meridoro 0:14 · Spot Meridoro 0:09 · Intervista 3 4:03 · Generico (verticale) 0:16 · Spot Meridoro 0:24</dd></div>
+          <div><dt>Regia</dt><dd>Il manifesto «La buona crescita», poi lo spot Meridoro: le mani nel foraggio, l’azienda dall’alto, le vacche in mangiatoia, l’agnello. Su «il sapere e la competenza» Meridoro nella puntata Rai 1; su «supporto tecnico» il laboratorio; il confezionamento Fiberfeed; chiude sull’allevatore.</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="beat">
+      <button class="frame" aria-label="Riproduci: Rossopregio · Come ti pare e brace">
+        <video src="assets/clips/sc8.mp4" poster="assets/clips/sc8.jpg" playsinline preload="none"></video>
+        <span class="tc">1:47,4 – 2:03,1</span><span class="play">▶</span>
+      </button>
+      <div class="info">
+        <p class="idx">Scena 08<span> · Rossopregio · Come ti pare e brace</span></p>
+        <dl>
+          <div><dt>Voce</dt><dd class="vo">Con «Come ti pare e Brace», Rossopregio racconta il valore della filiera bovina, il rapporto con gli allevatori sardi e l’impegno della Cooperativa per la qualità e la tracciabilità, avvicinando questo patrimonio anche al mondo del consumo.</dd></div>
+          <div><dt>A schermo</dt><dd>Marchio Rossopregio bianco in alto a sinistra dalla seconda inquadratura. Sottotitoli.</dd></div>
+          <div><dt>Riprese</dt><dd>Affissione SS Via Siglienti · Rai 1 · Azzurro 4:11 · Intervista 4 3:08 · Rai 1 · Azzurro 5:27 · Intervista 4 2:52 · 70 anni 1:45 · Rai 1 · Azzurro 8:36</dd></div>
+          <div><dt>Regia</dt><dd>L’affissione «Come ti pare e brace», i recinti dal drone della puntata Rai 1, Davide Garau al centro di allevamento, Marco Petede su «l’impegno della Cooperativa». Su «tracciabilità» i capi con la marca auricolare, la macelleria Rossopregio, chiude la tavola con i prodotti su «mondo del consumo».</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="beat">
+      <button class="frame" aria-label="Riproduci: Tre identità, una visione">
+        <video src="assets/clips/sc9.mp4" poster="assets/clips/sc9.jpg" playsinline preload="none"></video>
+        <span class="tc">2:03,1 – 2:13,6</span><span class="play">▶</span>
+      </button>
+      <div class="info">
+        <p class="idx">Scena 09<span> · Tre identità, una visione</span></p>
+        <dl>
+          <div><dt>Voce</dt><dd class="vo">Tre identità, tre linguaggi, tre mercati, uniti da una stessa visione: raccontare il valore delle filiere e delle persone che ne sono parte.</dd></div>
+          <div><dt>A schermo</dt><dd>Solo sottotitoli.</dd></div>
+          <div><dt>Riprese</dt><dd>Spot Primoverde 0:23 · Generico (verticale) 0:31 · 70 anni 2:05 · 70 anni 2:49 · Generico (verticale) 0:40 · Intervista 4 1:52</dd></div>
+          <div><dt>Regia</dt><dd>I tre mercati con tre mezzi: il furgone Primoverde, il camion Meridoro, il magazzino. Su «uniti da una stessa visione» la foto di gruppo davanti alla sede; gli allevamenti dall’alto; chiude Paola Uras su «persone».</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="beat">
+      <button class="frame" aria-label="Riproduci: Guardare al futuro">
+        <video src="assets/clips/sc10.mp4" poster="assets/clips/sc10.jpg" playsinline preload="none"></video>
+        <span class="tc">2:13,6 – 2:22,6</span><span class="play">▶</span>
+      </button>
+      <div class="info">
+        <p class="idx">Scena 10<span> · Guardare al futuro</span></p>
+        <dl>
+          <div><dt>Voce</dt><dd class="vo">Una Cooperativa che guarda al futuro, investe nell’innovazione e continua a riconoscere nelle proprie origini la forza del suo percorso.</dd></div>
+          <div><dt>A schermo</dt><dd>Solo sottotitoli.</dd></div>
+          <div><dt>Riprese</dt><dd>Intervista 1 1:55 · 70 anni 1:55 · 70 anni 0:54 · 70 anni 2:25</dd></div>
+          <div><dt>Regia</dt><dd>Brigitte Lasi al robot di mungitura su «guarda al futuro», il robot su «investe nell’innovazione», l’aratura coi buoi d’archivio su «origini», la sede dal drone sull’ultima frase. Poi la dissolvenza sulla chiusura.</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="beat">
+      <button class="frame" aria-label="Riproduci: I marchi">
+        <video src="assets/clips/end.mp4" poster="assets/clips/end.jpg" playsinline preload="none"></video>
+        <span class="tc">2:22,6 – 2:27,0</span><span class="play">▶</span>
+      </button>
+      <div class="info">
+        <p class="idx">Chiusura<span> · I marchi</span></p>
+        <dl>
+          <div><dt>Voce</dt><dd class="vo">—</dd></div>
+          <div><dt>A schermo</dt><dd>Fondo sabbia: marchio Produttori Arborea al centro, sotto Primoverde, Meridoro e Rossopregio nei loro colori.</dd></div>
+          
+          <div><dt>Regia</dt><dd>Dissolvenza dall’ultima ripresa al fondo sabbia; entra Produttori Arborea, poi i tre marchi uno dopo l’altro. La musica chiude con il suo finale.</dd></div>
+        </dl>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 class="sec-h">Punti da confermare</h2>
+  <div class="cols">
+    <div class="card"><h3>La durata</h3><p>Con il testo completo il video dura 2:27, lungo per un reel (di solito 30–90 secondi). Va bene per LinkedIn; per Instagram si può fare una versione corta con i blocchi 1, 5, 6, 7, 8 e 10, se il testo si può tagliare.</p></div>
+    <div class="card"><h3>Persone nel video</h3><p>Compaiono, tra gli altri: Renzo Capraro, Daniele Arfeli, Gianni Sardo, Vittorio Signor con il figlio, Renato Beltrame, Federica Delussu, Sandra Panetto, Davide Garau, Marco Petede (Rai 1), Paola Uras, Brigitte Lasi. Da confermare i nomi e che tutti abbiano dato l’assenso all’uso sui social.</p></div>
+    <div class="card"><h3>Rai 1</h3><p>La puntata è una registrazione dello schermo a bassa risoluzione: per questo è in cornice e non a tutto schermo, e abbiamo tagliato la scritta promozionale in alto. Se la cooperativa ha il file originale della Rai, le riprese possono andare a tutto schermo.</p></div>
+    <div class="card"><h3>Voce e musica</h3><p>Voce Simone Grimaldi, la stessa del video social corporate. Musica composta per il video, lunga quanto il video, con il finale sulla chiusura; resta bassa sotto la voce.</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Storyboard video riepilogativo Mk e Comunicazione 2026 · Materiali della cooperativa · Marchi e caratteri dal design system Produttori Arborea</div></footer>
+<script>
+(function(){
+  /* riproduzione: una scena alla volta */
+  document.querySelectorAll('.frame').forEach(function(f){
+    var v = f.querySelector('video'); if (!v) return;
+    f.addEventListener('click', function(){
+      document.querySelectorAll('.frame video').forEach(function(o){ if (o !== v) { o.pause(); o.closest('.frame').classList.remove('on'); } });
+      if (v.paused) { v.currentTime = 0; v.play(); f.classList.add('on'); } else { v.pause(); f.classList.remove('on'); }
+    });
+    v.addEventListener('ended', function(){ f.classList.remove('on'); });
+  });
+
+  /* commenti: uno per scena, salvati nel browser di chi scrive; «Scarica PDF» li raccoglie tutti */
+  var store = {
+    get: function(k){ try { return localStorage.getItem(k) || ''; } catch(e){ return ''; } },
+    set: function(k, v){ try { localStorage.setItem(k, v); return true; } catch(e){ return false; } }
+  };
+  var PFX = 'pa-riepilogo-2026:';
+  var who = document.getElementById('whoName');
+  who.value = store.get(PFX + 'nome');
+  who.addEventListener('input', function(){ store.set(PFX + 'nome', who.value.trim()); });
+  var today = function(){ return new Date().toLocaleDateString('it-IT', {day:'numeric', month:'long', year:'numeric'}); };
+  var beats = Array.prototype.slice.call(document.querySelectorAll('.beat'));
+  var sceneTitle = function(beat){ return beat.querySelector('.idx').textContent.trim(); };
+  beats.forEach(function(beat, i){
+    var short = beat.querySelector('.idx').firstChild.textContent.trim();
+    var key = PFX + 'scena-' + i, id = 'cmt-' + i;
+    var box = document.createElement('div'); box.className = 'cmt';
+    box.innerHTML = '<label for="' + id + '">Commento · ' + short + '</label>' +
+      '<textarea id="' + id + '" placeholder="Scrivi qui cosa cambiare in questa scena"></textarea>' +
+      '<span class="saved" aria-live="polite"></span>';
+    beat.appendChild(box);
+    var ta = box.querySelector('textarea'), saved = box.querySelector('.saved');
+    ta.value = store.get(key);
+    if (ta.value) saved.textContent = 'Salvato in questo browser';
+    ta.addEventListener('input', function(){
+      saved.textContent = store.set(key, ta.value) ? 'Salvato in questo browser' : 'Non salvato: scarica il PDF prima di chiudere';
+    });
+  });
+  var commented = function(){ return beats.filter(function(b){ return b.querySelector('.cmt textarea').value.trim(); }); };
+  var copied = document.getElementById('copied');
+
+  document.getElementById('pdfAll').addEventListener('click', function(){
+    var list = commented();
+    if (!list.length){ copied.textContent = 'Nessun commento da scaricare'; return; }
+    var name = who.value.trim(), added = [], waits = [];
+    list.forEach(function(beat, n){
+      var f = beat.querySelector('.frame'), v = f.querySelector('video');
+      if (v){ v.pause(); f.classList.remove('on'); }
+      var head = document.createElement('div'); head.className = 'pdf-head';
+      head.innerHTML = '<span></span><span><b></b></span>';
+      head.firstChild.textContent = 'Storyboard riepilogo 2026 · commenti' + (name ? ' di ' + name : '') + ' · ' + today();
+      head.querySelector('b').textContent = sceneTitle(beat) + ' · ' + (n + 1) + '/' + list.length;
+      var note = document.createElement('div'); note.className = 'pdf-note';
+      note.innerHTML = '<p>Commento</p><p></p>';
+      note.lastChild.textContent = beat.querySelector('.cmt textarea').value.trim();
+      beat.insertBefore(head, beat.firstChild); beat.appendChild(note);
+      added.push(head, note);
+      if (v){  // il video non si stampa: al suo posto il fotogramma
+        var img = document.createElement('img'); img.className = 'pdf-poster'; img.alt = '';
+        img.src = v.getAttribute('poster'); v.parentNode.insertBefore(img, v.nextSibling);
+        added.push(img); if (img.decode) waits.push(img.decode().catch(function(){}));
+      }
+      beat.classList.add('printing'); if (n === 0) beat.classList.add('pdf-first');
+    });
+    var oldTitle = document.title;
+    document.title = 'PA-riepilogo-2026-storyboard-commenti' + (name ? '-' + name.replace(/\s+/g, '-') : '');
+    document.body.classList.add('print-one');
+    var done = function(){
+      window.removeEventListener('afterprint', done);
+      document.body.classList.remove('print-one');
+      list.forEach(function(b){ b.classList.remove('printing', 'pdf-first'); });
+      added.forEach(function(x){ x.remove(); });
+      document.title = oldTitle;
+    };
+    window.addEventListener('afterprint', done);
+    Promise.all(waits).then(function(){ window.print(); });
+  });
+
+  document.getElementById('copyAll').addEventListener('click', function(){
+    var name = who.value.trim(), parts = commented().map(function(b){
+      return sceneTitle(b) + '\n' + b.querySelector('.cmt textarea').value.trim();
+    });
+    if (!parts.length){ copied.textContent = 'Nessun commento da copiare'; return; }
+    var text = 'Storyboard riepilogo 2026 · commenti' + (name ? ' di ' + name : '') + ' · ' + today() +
+      '\n' + location.href.split('#')[0] + '\n\n' + parts.join('\n\n');
+    var fallback = function(){
+      var old = document.querySelector('.copy-out'); if (old) old.remove();
+      var p = document.createElement('div'); p.className = 'copy-out';
+      p.innerHTML = '<textarea readonly aria-label="Testo dei commenti"></textarea><button type="button">Chiudi</button>';
+      p.querySelector('textarea').value = text;
+      p.querySelector('button').addEventListener('click', function(){ p.remove(); });
+      document.body.appendChild(p); p.querySelector('textarea').select();
+      copied.textContent = 'Seleziona e copia il testo';
+    };
+    if (navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(text).then(function(){
+        copied.textContent = parts.length + (parts.length === 1 ? ' commento copiato' : ' commenti copiati');
+      }, fallback);
+    } else fallback();
+  });
+})();
+</script>
+</body></html>
